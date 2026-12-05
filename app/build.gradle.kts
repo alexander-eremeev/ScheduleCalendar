@@ -21,7 +21,15 @@ android {
 
 //    namespace = libs.versions.applicationId.get().toString()
     namespace = "com.childmathematics.android.shiftschedule"
-     compileSdk = libs.versions.compile.sdk.get().toInt()
+//    compileSdk = libs.versions.compile.sdk.get().toInt()
+//     compileSdk = (37.2).toInt()
+
+    compileSdk {
+        version = release(37) {
+//;        version = release(libs.versions.compile.sdk.get().toInt()) {
+            minorApiLevel = 2
+        }
+    }
 
     buildToolsVersion = libs.versions.buildToolsVersion.get()
     ndkVersion = libs.versions.ndkVersion.get()
@@ -30,6 +38,7 @@ android {
         applicationId = libs.versions.applicationId.get()
         minSdk = libs.versions.min.sdk.get().toInt()
         targetSdk = libs.versions.target.sdk.get().toInt()
+//        targetSdk = (37).toInt()
         versionCode = libs.versions.versionCode.get().toInt()
         versionName = libs.versions.versionName.get()
 
@@ -110,7 +119,7 @@ android {
         }
         getByName("debug") {
 
-            multiDexEnabled = true
+//            multiDexEnabled = true
             isDebuggable = true
             isMinifyEnabled = false // включение/выключение ProGuard
    //         isShrinkResources = true
@@ -246,6 +255,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.savedstate)
     // песочница улучшения конфиденциальности пользователей
     implementation(libs.androidx.privacysandbox.tools.core)
+    implementation(libs.coil.kt)
 
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)

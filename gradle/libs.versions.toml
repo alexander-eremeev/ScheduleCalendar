@@ -6,6 +6,7 @@
 min-sdk = "26"
 target-sdk = "37"   #
 compile-sdk = "37"  #
+compile-sdk-minor = "2"  #
 # @keep
 #plugin = "0.8.1"
 # @keep
@@ -28,15 +29,15 @@ keystorePropertiesFile = "G:\\Public\\AndroidStudioProjects\\KeyStore\\ScheduleC
 #===== Compile =====
 #===================
 #androidGradlePlugin
-agp = "9.5.0"                               #
+agp = "9.5.3"                               #
 #---???????????????????
-jetbrainsKotlin = "2.4.21"                  #
-jetbrainsKotlinStdlib = "2.3.20"            #
+jetbrainsKotlin = "2.4.21"                  # [Hilt] Provided Metadata instance has version 2.5.0, while maximum supported version is 2.4.0
+jetbrainsKotlinStdlib = "2.4.21"            #
 jetbrainsKotlinxCoroutines = "1.11.0"       #
 #----------------------------------------
 googleAccompanist = "0.36.0"
-googleDevToolsKsp = "2.3.12"                 #
-googleDaggerHilt = "2.60.1"                 #
+googleDevToolsKsp = "2.3.14"                 #
+googleDaggerHilt = "2.61"                 #
 googleAds = "25.5.0"                        #
 googlePlayAppUpdate ="2.1.0"
 #---------------------------
@@ -47,29 +48,30 @@ androidxCoreKtx = "1.19.1"                  #
 androidxRecyclerview = "1.4.0"
 androidx-glance = "1.2.0"                   #
 androidxNavigation = "2.10.2"                #
-androidxLifecycle = "2.11.0"                #
+androidxLifecycle = "2.11.1"                #
 androidxAnnotation = "1.11.0"               #
 androidxViewpager2 = "1.1.0"                #
 androidxRoom = "2.8.5"
 androidxProfileinstaller = "1.4.1"
 androidxStartup = "1.2.0"
 androidxWindow = "1.5.1"
-androidxUiToolingPreview = "1.12.1"         #
-androidx-webkit = "1.17.0"                  #1.17.1   1.18.0-alpha02
+androidxUiToolingPreview = "1.13.1"         #
+androidx-webkit = "1.18.0"                  #1.17.1   1.18.0-alpha02
 #===========================
 #===== Android Compose ===       ==
 #===========================
-androidxComposeBom = "2026.09.00"           #
+androidxComposeBom = "2026.12.00"           #
 #---------------
 androidxActivityCompose = "1.13.0"          #
 androidxComposeCompiler = "1.5.15"          #agp
 #--------------------------------
-firebaseBom = "35.1.0"
+coil = "2.7.0"
+firebaseBom = "35.2.0"
 firebaseCrashlyticsPlugin = "3.0.6"
 firebasePerfPlugin = "2.0.2"
 #--------------------------
 #this plugin provides a task to determine which dependencies have updates.
-benmanesVersions = "0.66.0"
+benmanesVersions = "0.67.0"
 #littlerobotsVersionCatalogUpdate = "latest.release" #0.8.1"  # nl.littlerobots.version-catalog-update
 littlerobotsVersionCatalogUpdate = "1.1.2"
 #Square’s meticulous HTTP client for Java and Kotlin.
@@ -91,7 +93,7 @@ androidxTestExt = "1.3.0"
 androidxTestRunner = "1.7.0"
 androidxTestMonitor = "1.8.0"
 androidxTestEspressoCore = "3.7.0"
-androidxComposeUiTestManifest = "1.12.1"
+androidxComposeUiTestManifest = "1.13.1"
 #testandroidxjunit = "1.1.3"
 #testandroidxrules =  "1.4.0"
 #testandroidxuiautomator =  "2.2.0"
@@ -100,9 +102,9 @@ junitTest = "4.13.2"
 toolsCore = "1.0.0-alpha14"
 material = "1.14.0"
 junit = "4.13.2"
-uiUnit = "1.12.1"
-foundationLayout = "1.12.1"
-foundation = "1.12.1"
+uiUnit = "1.13.1"
+foundationLayout = "1.13.1"
+foundation = "1.13.1"
 coreI18n = "1.0.0"
 core-splashscreen = "1.2.0"
 #===================#===================#===================#===================
@@ -223,6 +225,10 @@ androidx-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4
 androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "androidxComposeUiTestManifest"  }
 #androidx-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 #androidx-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+#-------------------------------------------------
+coil-kt = { group = "io.coil-kt", name = "coil", version.ref = "coil" }
+coil-kt-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil" }
+coil-kt-svg = { group = "io.coil-kt", name = "coil-svg", version.ref = "coil" }
 #-------------------------------------------------
 firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
 firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }

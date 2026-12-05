@@ -7,7 +7,7 @@ plugins {
 //    id("org.jetbrains.kotlin.android") version libs.versions.jetbrainsKotlin apply false
     id("org.jetbrains.kotlin.plugin.compose") version libs.versions.jetbrainsKotlin apply false
 
-    id("com.google.devtools.ksp") version libs.versions.googleDevToolsKsp apply false
+   id("com.google.devtools.ksp") version libs.versions.googleDevToolsKsp apply false
     id("com.google.dagger.hilt.android") version libs.versions.googleDaggerHilt apply false
 
     // Plugin для настройки параметров компилятора Room
