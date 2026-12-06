@@ -255,7 +255,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.savedstate)
     // песочница улучшения конфиденциальности пользователей
     implementation(libs.androidx.privacysandbox.tools.core)
-    implementation(libs.coil.kt)
+    implementation(libs.coil3.compose)
 
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.analytics)

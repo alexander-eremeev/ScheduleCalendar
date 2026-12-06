@@ -43,6 +43,9 @@ import com.google.android.play.core.install.model.UpdateAvailability
 import java.time.LocalDate
 import java.time.format.TextStyle
 import java.util.Locale
+import androidx.compose.ui.platform.LocalLocale
+import coil3.compose.AsyncImage
+
 
 @Composable
 fun MainPageShow(
@@ -100,6 +103,7 @@ fun MainPageShow(
         }
 
         //============================================
+        /*
         Image(
             contentScale = ContentScale.FillWidth,
 //            contentScale = ContentScale.FillWidth,
@@ -109,6 +113,29 @@ fun MainPageShow(
             painter =  painterResource(id = R.drawable.carpenterworks_1280),
             contentDescription = null
         )
+        */
+        AsyncImage(
+            model = R.drawable.carpenterworks_1280,
+            contentScale = ContentScale.FillWidth,
+            modifier = Modifier
+                .verticalScroll(rememberScrollState())
+                .padding(0.dp,imageHightDp),
+            contentDescription = null
+        )
+
+
+        /*
+
+        AsyncImage(
+    model = "https://example.com/image.jpg",
+    contentDescription = "Описание изображения",
+    modifier = Modifier
+        .size(120.dp)
+        .clip(CircleShape),
+    contentScale = ContentScale.Crop
+)
+         */
+
         Column(
             modifier = Modifier
                 .fillMaxWidth()
@@ -122,7 +149,7 @@ fun MainPageShow(
                     .align(End),
             )
             LocalDate.now().month
-                .getDisplayName(TextStyle.FULL_STANDALONE, Locale.getDefault())?.let {
+                .getDisplayName(TextStyle.FULL_STANDALONE, LocalLocale.current.platformLocale)?.let {
                     Text(
                         text = it
                             .lowercase(),
@@ -140,7 +167,7 @@ fun MainPageShow(
                 .align(End),
             )
             LocalDate.now().dayOfWeek
-                .getDisplayName(TextStyle.FULL_STANDALONE, Locale.getDefault())?.let {
+                .getDisplayName(TextStyle.FULL_STANDALONE, LocalLocale.current.platformLocale)?.let {
                     Text(
                         text = it
                             .lowercase(),
