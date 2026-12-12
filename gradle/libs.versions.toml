@@ -65,8 +65,8 @@ androidxComposeBom = "2026.12.00"           #
 androidxActivityCompose = "1.13.0"          #
 androidxComposeCompiler = "1.5.15"          #agp
 #--------------------------------
-coil = "3.6.3"
-firebaseBom = "35.2.0"
+coil = "3.7.0"
+firebaseBom = "35.3.0"
 firebaseCrashlyticsPlugin = "3.0.6"
 firebasePerfPlugin = "2.0.2"
 #--------------------------
