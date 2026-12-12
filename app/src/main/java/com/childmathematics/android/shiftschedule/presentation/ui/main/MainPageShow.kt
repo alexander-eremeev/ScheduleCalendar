@@ -31,7 +31,7 @@ import androidx.compose.ui.unit.sp
 
 
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.childmathematics.android.basement.lib.ads.yandex.mYaInterstitialAdOnOff
+//import com.childmathematics.android.basement.lib.ads.yandex.mYaInterstitialAdOnOff
 
 import com.childmathematics.android.shiftschedule.BuildConfig
 import com.childmathematics.android.shiftschedule.R
@@ -61,7 +61,7 @@ fun MainPageShow(
     screenHeightDp = LocalConfiguration.current.screenHeightDp
     changeHightDp = screenHeightDp
     if( BuildConfig.YaAdsEnable) {
-        mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
+//       mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
         if (screenHeightDp > 800)
             changeHightDp = screenHeightDp-bannerHightWithVideoMin-bannerHightPlus
         else changeHightDp = screenHeightDp-bannerHightMin-bannerHightPlus

@@ -27,7 +27,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.childmathematics.android.basement.lib.ads.ui.theme.Shapes
+import com.childmathematics.android.basement.lib.webview.ui.theme.Shapes
+//import com.childmathematics.android.basement.lib.ads.ui.theme.Shapes
 import com.childmathematics.android.shiftschedule.data.models.CountryEntity
 import com.childmathematics.android.shiftschedule.presentation.util.SnackbarEffect
 import kotlinx.coroutines.flow.collectLatest

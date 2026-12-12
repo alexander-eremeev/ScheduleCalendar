@@ -32,7 +32,7 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat.startActivity
-import com.childmathematics.android.basement.lib.ads.yandex.mYaInterstitialAdOnOff
+//import com.childmathematics.android.basement.lib.ads.yandex.mYaInterstitialAdOnOff
 import com.childmathematics.android.shiftschedule.BuildConfig
 import com.childmathematics.android.shiftschedule.util.bannerHightMin
 import com.childmathematics.android.shiftschedule.util.bannerHightPlus
@@ -50,7 +50,7 @@ fun WebViewMainScreen(siteName:  String) {
     screenHeightDp = LocalConfiguration.current.screenHeightDp
     changeHightDp = screenHeightDp
     if( BuildConfig.YaAdsEnable) {
-        mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
+//        mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
         if (screenHeightDp > 800)
             changeHightDp = screenHeightDp- bannerHightWithVideoMin - bannerHightPlus
         else changeHightDp = screenHeightDp- bannerHightMin - bannerHightPlus

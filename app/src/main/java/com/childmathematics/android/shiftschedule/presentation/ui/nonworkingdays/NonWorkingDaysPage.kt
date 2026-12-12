@@ -49,7 +49,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.childmathematics.android.basement.lib.ads.ui.theme.Shapes
+//import com.childmathematics.android.basement.lib.ads.ui.theme.Shapes
 import com.childmathematics.android.basement.lib.composecalendar.CalendarState
 import com.childmathematics.android.basement.lib.composecalendar.SelectableCalendar
 import com.childmathematics.android.basement.lib.composecalendar.day.DayState
@@ -57,6 +57,7 @@ import com.childmathematics.android.basement.lib.composecalendar.rememberSelecta
 import com.childmathematics.android.basement.lib.composecalendar.selection.DynamicSelectionState
 import com.childmathematics.android.basement.lib.composecalendar.selection.SelectionMode
 import com.childmathematics.android.basement.lib.composecalendar.selection.SelectionState
+import com.childmathematics.android.basement.lib.webview.ui.theme.Shapes
 import com.childmathematics.android.shiftschedule.BuildConfig
 import com.childmathematics.android.shiftschedule.data.models.CountryEntity
 import com.childmathematics.android.shiftschedule.data.models.NonWorkingDaysEntity

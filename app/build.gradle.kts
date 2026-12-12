@@ -194,6 +194,7 @@ extensions.configure<RoomExtension> {
 }
 
 dependencies {
+    implementation(libs.androidx.material3)
     implementation( libs.dev.chrisbanes.snapper.snapper)    //?????? Snapper в настоящее время устарел,
     // поскольку его функционал заменен на SnapFlingBehavior,
     // доступный в Jetpack Compose 1.3.0.
@@ -274,7 +275,7 @@ dependencies {
     // /////////////
     // ADS SUPPORT
     // ////
-    implementation(libs.google.ads)
+    //implementation(libs.google.ads)
 //    implementation(libs.yandex.mobileads)
 //        implementation(libs.yandex.mobmetrica)
 //        implementation(libs.yandex.appmetrica)

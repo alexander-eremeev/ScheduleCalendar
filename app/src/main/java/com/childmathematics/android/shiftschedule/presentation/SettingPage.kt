@@ -1,34 +1,32 @@
 package com.childmathematics.android.shiftschedule.presentation
 
-import android.content.Context
+//import com.childmathematics.android.shiftschedule.navigation.Routes
+//import com.childmathematics.android.shiftschedule.runtime.navigation.SettingNavHost
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Alignment.Companion.CenterHorizontally
-import androidx.compose.ui.Alignment.Companion.End
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.childmathematics.android.basement.lib.ads.admob.AdBannerNetworkApp
-import com.childmathematics.android.basement.lib.ads.admob.AdInterstitialNetworkApp
 import com.childmathematics.android.shiftschedule.BuildConfig
-import com.childmathematics.android.basement.lib.ads.yandex.mYaInterstitialAdOnOff
-//import com.childmathematics.android.shiftschedule.navigation.Routes
-//import com.childmathematics.android.shiftschedule.runtime.navigation.SettingNavHost
 import com.childmathematics.android.shiftschedule.util.bannerHightMin
 import com.childmathematics.android.shiftschedule.util.bannerHightPlus
 import com.childmathematics.android.shiftschedule.util.bannerHightWithVideoMin
+
 //import com.google.accompanist.navigation.material.ExperimentalMaterialNavigationApi
 //import com.google.accompanist.navigation.material.bottomSheet
 //import com.yandex.metrica.YandexMetrica
@@ -51,15 +49,15 @@ fun SettingPageShow(currentRoute : String) {
     screenHeightDp = LocalConfiguration.current.screenHeightDp
     changeHightDp = screenHeightDp
     if( BuildConfig.YaAdsEnable || BuildConfig.AdMobEnable) {
-        mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
+//        mYaInterstitialAdOnOff = false      // запрет YaInterstitial  рекламы
 //        ShowYaInterstitial()
         if (screenHeightDp > 800)
             changeHightDp = screenHeightDp-bannerHightWithVideoMin-bannerHightPlus
         else changeHightDp = screenHeightDp-bannerHightMin-bannerHightPlus
     }
     if (BuildConfig.AdMobEnable) {
-        AdBannerNetworkApp()
-        AdInterstitialNetworkApp(LocalContext.current)
+    //    AdBannerNetworkApp()
+    //    AdInterstitialNetworkApp(LocalContext.current)
     }
 
 //    Surface(elevation = 8.dp, shape = RoundedCornerShape(12.dp)) {

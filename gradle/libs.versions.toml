@@ -107,6 +107,7 @@ foundationLayout = "1.13.1"
 foundation = "1.13.1"
 coreI18n = "1.0.0"
 core-splashscreen = "1.2.0"
+material3 = "1.5.0"
 #===================#===================#===================#===================
 [libraries]
 #===================
@@ -259,6 +260,7 @@ androidx-compose-ui-unit = { group = "androidx.compose.ui", name = "ui-unit", ve
 androidx-compose-foundation-layout = { group = "androidx.compose.foundation", name = "foundation-layout", version.ref = "foundationLayout" }
 androidx-foundation = { group = "androidx.compose.foundation", name = "foundation", version.ref = "foundation" }
 androidx-core-i18n = { group = "androidx.core", name = "core-i18n", version.ref = "coreI18n" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 #junit = { group = "junit", name = "junit", version.ref = "junit" }
 #===================#===================#===================#===================
 [bundles]
