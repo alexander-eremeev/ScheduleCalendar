@@ -12,9 +12,9 @@ compile-sdk-minor = "2"  #
 # @keep
 ndkVersion = "30.0.16138531"    #		30.0.16138531 rc3
 # @keep
-versionCode = "228"
+versionCode = "229"
 # @keep
-versionName = "2.2.8"
+versionName = "2.2.9"
 # @keep
 applicationId = "com.childmathematics.android.shiftschedule"
 # @keep
